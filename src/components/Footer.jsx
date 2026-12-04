@@ -1,7 +1,7 @@
 
 
-const Footer = ({ContactUs ,SocialMedia, imageUrl}) => {
-    console.log("   data", imageUrl);
+const Footer = ({ContactUs ,SocialMedia, ashish}) => {
+    // console.log("   ashish", ashish);
     
   return (
     <div className="flex bg-gray-300 justify-evenly justify-items-end mb-4 h-40 items-center">
@@ -18,11 +18,9 @@ const Footer = ({ContactUs ,SocialMedia, imageUrl}) => {
         <p className="my-2">Twitter</p>
         <p className="my-2">Instagram</p>
       </div>
-      <div>
-        <h1>9</h1>
-        <p className="my-2">&copy; 2023 My App. All rights reserved.</p>
-        <p className="my-2">&copy; 2023 My App. All rights reserved.</p>
-        <p className="my-2">&copy; 2023 My App. All rights reserved.</p>
+      <div className="text-center">
+        <h1 >image</h1>
+      <img src={ashish[0]} alt=" footer image 1" className="h-32 w-32 rounded-full cover "/>
       </div>
     </div>
   )
