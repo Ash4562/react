@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import  { useState } from 'react'
 import { FaShoppingCart } from "react-icons/fa";
 
 
@@ -6,7 +6,7 @@ const Header = () => {
 
 
   const [count, setCount] = useState("Ashish");
-  console.log("count", count);
+  // console.log("count", count);
 
 
   return (
@@ -28,6 +28,8 @@ const Header = () => {
       </button>
 
       <button  onClick={() => setCount("Amit")}> name change Amit</button>
+
+      
 
     </div>
   )
